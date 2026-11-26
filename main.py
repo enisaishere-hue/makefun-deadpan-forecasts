@@ -6,6 +6,8 @@ meteorologist: sunny, with a 90% chance of nothing happening, again.
 Absurd, but delivered like a real forecast -- concrete number, real
 cadence, a city that never was.
 
+Deadpan is the whole register here: the forecast reads like a real broadcast, which is what makes the invented city feel real.
+
 The program writes that one forecast line to entry.txt in the output
 directory (MAKEFUN_OUTPUT_DIR, default /output). A command-line
 argument may name the directory instead, but the grader passes none.
